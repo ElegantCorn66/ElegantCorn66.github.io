@@ -27,6 +27,9 @@ sup { line-height: 0; }
 .role { margin-bottom: 0.5rem; font-size: 1.05rem; }
 .links { display: flex; flex-wrap: wrap; gap: 0.2rem 1.5rem; }
 .rel { margin-top: -0.35rem; }
+.intro { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; margin-top: 1.8rem; }
+.intro h1 { margin-top: 0; }
+.intro img { flex: none; width: 9rem; height: 9rem; border: 1px solid #d5d9de; border-radius: 4px; }
 
 .rows { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.75rem 1.25rem; margin: 0; }
 .rows dt { color: #4a5059; }
@@ -45,6 +48,7 @@ footer { margin-top: 3rem; padding: 1rem 0 2rem; border-top: 1px solid #d5d9de; 
 @media (max-width: 600px) {
   html { font-size: 18px; }
   nav { gap: 0.25rem 1.2rem; }
+  .intro { flex-direction: column-reverse; align-items: flex-start; gap: 1rem; }
   .rows { grid-template-columns: 1fr; gap: 0; }
   .rows dd { margin-bottom: 0.9rem; }
 }
